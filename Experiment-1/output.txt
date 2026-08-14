@@ -1,0 +1,24 @@
+======================================
+      TEXTHACK ARTICLE REPOSITORY
+======================================
+
+-------------------------------------------
+Article ID : 101
+Title      : Artificial Intelligence
+Word Count : 11
+Content    : 
+Artificial Intelligence is transforming healthcare. Machine learning assists doctors in diagnosis.
+-------------------------------------------
+
+-------------------------------------------
+Article ID : 102
+Title      : Machine Learning
+Word Count : 13
+Content    : 
+Machine Learning is a subset of Artificial Intelligence. It learns patterns from data.
+-------------------------------------------
+
+Repository Statistics
+----------------------
+Total Articles Loaded : 2
+Total Words           : 24
