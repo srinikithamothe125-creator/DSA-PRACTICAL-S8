@@ -1,0 +1,18 @@
+=====================================
+     TEXTHACK RABIN-KARP SEARCH
+=====================================
+Enter keyword to search : 
+=====================================
+       RABIN-KARP PATTERN SEARCH
+=====================================
+Article ID : 102
+Title : Algorithms
+Pattern found at position : 0
+Pattern found at position : 81
+Total occurrences : 2
+----------------------------------------
+Article ID : 103
+Title : Computer Science
+Pattern found at position : 46
+Total occurrences : 1
+----------------------------------------
