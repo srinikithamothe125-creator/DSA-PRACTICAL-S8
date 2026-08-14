@@ -1,0 +1,12 @@
+=====================================
+      TEXTHACK QUERY PROCESSOR
+=====================================
+Enter keyword to search : 
+Matching Articles
+----------------------------------------
+Article ID : 103
+Title      : Computer Networks
+Word Count : 18
+Content    : 
+Computer networks allow devices to communicate and share resources. Network protocols provide rules for reliable communication between devices.
+----------------------------------------
