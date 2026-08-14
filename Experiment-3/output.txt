@@ -1,0 +1,21 @@
+=====================================
+      TEXTHACK PATTERN SEARCH
+=====================================
+Enter keyword to search : 
+=====================================
+       NAIVE PATTERN MATCHING
+=====================================
+Article ID : 101
+Title : Data Structures
+Pattern found at position : 0
+Pattern found at position : 120
+Total occurrences : 2
+
+=====================================
+          KMP PATTERN MATCHING
+=====================================
+Article ID : 101
+Title : Data Structures
+Pattern found at position : 0
+Pattern found at position : 120
+Total occurrences : 2
