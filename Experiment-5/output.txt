@@ -1,0 +1,38 @@
+======================================
+       EXPERIMENT - 5
+ Edit Distance and Fuzzy Search
+   Wagner-Fischer Algorithm
+======================================
+
+Enter first string: Enter second string: 
+Edit Distance = 3
+
+Wagner-Fischer DP Table:
+      s i t t i n g 
+  0 1 2 3 4 5 6 7 
+k 1 1 2 3 4 5 6 7 
+i 2 2 1 2 3 4 5 6 
+t 3 3 2 1 2 3 4 5 
+t 4 4 3 2 1 2 3 4 
+e 5 5 4 3 2 2 3 4 
+n 6 6 5 4 3 3 2 3 
+
+--------------------------------------
+Fuzzy Search Example
+--------------------------------------
+Enter search word: Enter maximum allowed edit distance: 
+Fuzzy Search
+Query: algoritm
+Allowed edit distance: 2
+Distance between "algoritm" and "algorithm" = 1
+  -> Match: algorithm
+Distance between "algoritm" and "algorithms" = 2
+  -> Match: algorithms
+Distance between "algoritm" and "algebra" = 5
+Distance between "algoritm" and "programming" = 9
+Distance between "algoritm" and "program" = 6
+Distance between "algoritm" and "dynamic" = 7
+Distance between "algoritm" and "database" = 8
+Distance between "algoritm" and "computer" = 8
+Distance between "algoritm" and "science" = 8
+Distance between "algoritm" and "search" = 7
